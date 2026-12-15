@@ -1,3 +1,14 @@
+1.5.3 - Tuesday 15 December 2026
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+- Updated: Tested on PHP 8.6. The test suite runs on PHP 8.6 with every
+  deprecation shown and none comes from this component; no code change was
+  needed. The workflow tests PHP 7.4 to 8.6.
+- Added: README.md describes the PHP 8.6 compatibility: what was checked,
+  which PHP changes matter here, where problems could still come up and how
+  to find and report them.
+
+
 1.5.2 - Friday 6 November 2026
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
